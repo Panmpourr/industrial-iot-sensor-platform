@@ -282,14 +282,5 @@ Security & Data Protection
 - CORS Policies: Strict access restriction to backend API endpoints, allowing only whitelisted origins.
 - Data Isolation: Sensors and their measurements are linked to their owner via foreign keys; data queries are scoped by user.
   
-Author & Supervision
---------------------
-Author: Panagiotis Bourmpoulas (AM: 2020/134)
-Supervisor: Assistant Professor Dimitrios Bechtsis
-Institution: International University of Greece – Department of Production and Management Engineering
-Thesis title: Development of a REACT application for data flows in industry
-Year: 2025
 
-License
--------
-All rights reserved. For non-commercial, educational or research use only, provided that the source is acknowledged. See the copyright notice in the full thesis (page 2).
+
