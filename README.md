@@ -255,7 +255,7 @@ The Process (Development Workflow)
 7. Real-time integration – History is loaded via the REST API; new readings are pushed to the dashboard with SignalR (WebSockets) as soon as they are stored.
 8. Dockerization – Created Dockerfiles and docker-compose.yml to run all services consistently.
 9. Testing – Validated with actual Arduino, TTN, and simulated PLC/OPC UA data.
-10. Documentation – Wrote thesis (PDF) and this README.
+10. Documentation – README.
 
 What I Learned
 --------------
@@ -264,7 +264,7 @@ What I Learned
 - Handling real-time data flows and visualizing them with Chart.js and Recharts.
 - Implementing secure authentication (PBKDF2 password hashing, JWT, CORS).
 - Using Docker to containerize and orchestrate frontend, backend, and database services.
-- The power of AI assistance (ChatGPT) during development – debugging, code refactoring, and documentation writing.
+- The power of AI assistance during development – debugging, code refactoring, and documentation writing.
 - Managing geolocation with Leaflet.
 
 How It Can Be Improved (Future Work)
